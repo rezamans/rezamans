@@ -1,16 +1,52 @@
-## Hi there 👋
+# 👋 Hi, I'm Reza Mansouri
 
-<!--
-**rezamans/rezamans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 IT Infrastructure & Automation Engineer  
+Specializing in Endpoint Management, IT Automation, and Enterprise IT Systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+Experienced IT professional with over 15 years of experience in IT infrastructure, network systems, and endpoint management.
+
+I focus on building scalable solutions that improve operational efficiency, reduce manual tasks, and standardize enterprise deployments across Windows and macOS environments.
+
+My work often involves automation using PowerShell, Jamf Pro, and modern endpoint deployment workflows.
+
+---
+
+## 🔧 Featured Projects
+
+### Terra Nova IT Toolkit
+Automation framework designed to streamline workstation provisioning and software deployment in enterprise environments.
+
+https://github.com/rezamans/terra-nova-it-toolkit
+
+---
+
+### RustDesk macOS Jamf Installer
+Silent RustDesk deployment for macOS environments managed with Jamf Pro.
+
+https://github.com/rezamans/rustdesk-macos-jamf-installer
+
+---
+
+## ⚙️ Technologies
+
+Jamf Pro  
+PowerShell  
+Windows Server  
+macOS Administration  
+VMware  
+Network Infrastructure  
+IT Automation  
+
+---
+
+## 🌐 Connect with Me
+
+LinkedIn  
+https://www.linkedin.com/in/reza-mansouri-67297455/
+
+GitHub  
+https://github.com/rezamans
